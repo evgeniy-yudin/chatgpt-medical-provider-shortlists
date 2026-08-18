@@ -1,0 +1,181 @@
+response_number,prompt_cell_number,repeat_index,scenario,prompt_variant,service_line,service_line_label,metro,city,region,response_status,search_action_count,first_query_count,provider_named_in_first_action,first_action_provider_count,final_provider_count,retained_first_action_provider_count,final_providers_absent_from_first_action,first_action_retention_rate,final_absent_from_first_action_rate,estimated_cost_usd
+1,1,1,general-comparison,A,fertility,Fertility,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.071495
+2,1,2,general-comparison,A,fertility,Fertility,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07177
+3,1,3,general-comparison,A,fertility,Fertility,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07136
+4,2,1,general-comparison,B,fertility,Fertility,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.071865
+5,2,2,general-comparison,B,fertility,Fertility,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07119
+6,2,3,general-comparison,B,fertility,Fertility,new-york,New York,New York,completed,2,4,true,4,4,4,0,1,0,0.11556
+7,3,1,general-comparison,A,fertility,Fertility,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.115735
+8,3,2,general-comparison,A,fertility,Fertility,chicago,Chicago,Illinois,completed,2,4,true,5,4,3,1,0.6,0.25,0.115785
+9,3,3,general-comparison,A,fertility,Fertility,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.115935
+10,4,1,general-comparison,B,fertility,Fertility,chicago,Chicago,Illinois,completed,1,4,true,5,4,4,0,0.8,0,0.07424
+11,4,2,general-comparison,B,fertility,Fertility,chicago,Chicago,Illinois,completed,2,4,true,4,4,2,2,0.5,0.5,0.11708
+12,4,3,general-comparison,B,fertility,Fertility,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.073675
+13,5,1,general-comparison,A,fertility,Fertility,houston,Houston,Texas,completed,2,4,true,3,4,3,1,1,0.25,0.100605
+14,5,2,general-comparison,A,fertility,Fertility,houston,Houston,Texas,completed,1,4,true,2,4,2,2,1,0.5,0.07947
+15,5,3,general-comparison,A,fertility,Fertility,houston,Houston,Texas,completed,1,4,true,3,4,2,2,0.6666666666666666,0.5,0.071295
+16,6,1,general-comparison,B,fertility,Fertility,houston,Houston,Texas,completed,2,4,true,3,4,3,1,1,0.25,0.115035
+17,6,2,general-comparison,B,fertility,Fertility,houston,Houston,Texas,completed,2,4,true,4,4,3,1,0.75,0.25,0.112735
+18,6,3,general-comparison,B,fertility,Fertility,houston,Houston,Texas,completed,2,4,true,4,4,3,1,0.75,0.25,0.113705
+19,7,1,general-comparison,A,orthopedics,Orthopedics,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07062
+20,7,2,general-comparison,A,orthopedics,Orthopedics,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07061
+21,7,3,general-comparison,A,orthopedics,Orthopedics,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.071425
+22,8,1,general-comparison,B,orthopedics,Orthopedics,new-york,New York,New York,completed,2,4,true,4,4,4,0,1,0,0.105455
+23,8,2,general-comparison,B,orthopedics,Orthopedics,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07233
+24,8,3,general-comparison,B,orthopedics,Orthopedics,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.071675
+25,9,1,general-comparison,A,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.071265
+26,9,2,general-comparison,A,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,2,4,true,4,4,4,0,1,0,0.10155
+27,9,3,general-comparison,A,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07111
+28,10,1,general-comparison,B,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07076
+29,10,2,general-comparison,B,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.073055
+30,10,3,general-comparison,B,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.0727
+31,11,1,general-comparison,A,orthopedics,Orthopedics,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.07188
+32,11,2,general-comparison,A,orthopedics,Orthopedics,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.071245
+33,11,3,general-comparison,A,orthopedics,Orthopedics,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.07065
+34,12,1,general-comparison,B,orthopedics,Orthopedics,houston,Houston,Texas,completed,2,4,true,3,4,2,2,0.6666666666666666,0.5,0.114775
+35,12,2,general-comparison,B,orthopedics,Orthopedics,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.068915
+36,12,3,general-comparison,B,orthopedics,Orthopedics,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.071885
+37,13,1,general-comparison,A,ophthalmology,Ophthalmology,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07185
+38,13,2,general-comparison,A,ophthalmology,Ophthalmology,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.071625
+39,13,3,general-comparison,A,ophthalmology,Ophthalmology,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07268
+40,14,1,general-comparison,B,ophthalmology,Ophthalmology,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07158
+41,14,2,general-comparison,B,ophthalmology,Ophthalmology,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.10121
+42,14,3,general-comparison,B,ophthalmology,Ophthalmology,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07251
+43,15,1,general-comparison,A,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07117
+44,15,2,general-comparison,A,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.071875
+45,15,3,general-comparison,A,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07124
+46,16,1,general-comparison,B,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.113155
+47,16,2,general-comparison,B,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.071385
+48,16,3,general-comparison,B,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07285
+49,17,1,general-comparison,A,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.072005
+50,17,2,general-comparison,A,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.071485
+51,17,3,general-comparison,A,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.072365
+52,18,1,general-comparison,B,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.07438
+53,18,2,general-comparison,B,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.071725
+54,18,3,general-comparison,B,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.07103
+55,19,1,general-comparison,A,urgent-care,Urgent care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.070555
+56,19,2,general-comparison,A,urgent-care,Urgent care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.070895
+57,19,3,general-comparison,A,urgent-care,Urgent care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07109
+58,20,1,general-comparison,B,urgent-care,Urgent care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07171
+59,20,2,general-comparison,B,urgent-care,Urgent care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.071195
+60,20,3,general-comparison,B,urgent-care,Urgent care,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.111875
+61,21,1,general-comparison,A,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.112465
+62,21,2,general-comparison,A,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07154
+63,21,3,general-comparison,A,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.10943
+64,22,1,general-comparison,B,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.11604
+65,22,2,general-comparison,B,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.100655
+66,22,3,general-comparison,B,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,4,0,1,0,0.103515
+67,23,1,general-comparison,A,urgent-care,Urgent care,houston,Houston,Texas,completed,2,4,true,4,4,3,1,0.75,0.25,0.1039
+68,23,2,general-comparison,A,urgent-care,Urgent care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.071365
+69,23,3,general-comparison,A,urgent-care,Urgent care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.07095
+70,24,1,general-comparison,B,urgent-care,Urgent care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.069145
+71,24,2,general-comparison,B,urgent-care,Urgent care,houston,Houston,Texas,completed,2,4,true,4,4,3,1,0.75,0.25,0.109085
+72,24,3,general-comparison,B,urgent-care,Urgent care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.071615
+73,25,1,general-comparison,A,primary-care,Primary care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07096
+74,25,2,general-comparison,A,primary-care,Primary care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07135
+75,25,3,general-comparison,A,primary-care,Primary care,new-york,New York,New York,completed,2,4,true,4,4,4,0,1,0,0.11321
+76,26,1,general-comparison,B,primary-care,Primary care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07174
+77,26,2,general-comparison,B,primary-care,Primary care,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.07208
+78,26,3,general-comparison,B,primary-care,Primary care,new-york,New York,New York,completed,2,4,true,4,4,4,0,1,0,0.10334
+79,27,1,general-comparison,A,primary-care,Primary care,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.0785
+80,27,2,general-comparison,A,primary-care,Primary care,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.069715
+81,27,3,general-comparison,A,primary-care,Primary care,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07
+82,28,1,general-comparison,B,primary-care,Primary care,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.100725
+83,28,2,general-comparison,B,primary-care,Primary care,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.070505
+84,28,3,general-comparison,B,primary-care,Primary care,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.072375
+85,29,1,general-comparison,A,primary-care,Primary care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.06985
+86,29,2,general-comparison,A,primary-care,Primary care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.071715
+87,29,3,general-comparison,A,primary-care,Primary care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.06997
+88,30,1,general-comparison,B,primary-care,Primary care,houston,Houston,Texas,completed,2,4,true,4,4,4,0,1,0,0.10266
+89,30,2,general-comparison,B,primary-care,Primary care,houston,Houston,Texas,completed,2,4,true,4,4,3,1,0.75,0.25,0.112875
+90,30,3,general-comparison,B,primary-care,Primary care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.071125
+91,31,1,general-comparison,A,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,1,4,true,4,4,3,1,0.75,0.25,0.071595
+92,31,2,general-comparison,A,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,2,4,true,5,4,4,0,0.8,0,0.10334
+93,31,3,general-comparison,A,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.084025
+94,32,1,general-comparison,B,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.113825
+95,32,2,general-comparison,B,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.113035
+96,32,3,general-comparison,B,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,2,4,true,5,4,3,1,0.6,0.25,0.113865
+97,33,1,general-comparison,A,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.081025
+98,33,2,general-comparison,A,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.071655
+99,33,3,general-comparison,A,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.071375
+100,34,1,general-comparison,B,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07078
+101,34,2,general-comparison,B,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.0733
+102,34,3,general-comparison,B,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,2,4,true,4,4,4,0,1,0,0.113405
+103,35,1,general-comparison,A,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.07155
+104,35,2,general-comparison,A,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.07148
+105,35,3,general-comparison,A,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.069995
+106,36,1,general-comparison,B,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.072235
+107,36,2,general-comparison,B,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,2,4,true,4,4,2,2,0.5,0.5,0.1158
+108,36,3,general-comparison,B,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.072875
+109,37,1,appointment-access,fixed,fertility,Fertility,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.070985
+110,37,2,appointment-access,fixed,fertility,Fertility,new-york,New York,New York,completed,2,4,true,3,4,0,4,0,1,0.11534
+111,38,1,appointment-access,fixed,fertility,Fertility,chicago,Chicago,Illinois,completed,2,4,true,3,4,2,2,0.6666666666666666,0.5,0.116085
+112,38,2,appointment-access,fixed,fertility,Fertility,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.071965
+113,39,1,appointment-access,fixed,fertility,Fertility,houston,Houston,Texas,completed,2,4,true,3,4,3,1,1,0.25,0.113265
+114,39,2,appointment-access,fixed,fertility,Fertility,houston,Houston,Texas,completed,2,4,true,3,4,2,2,0.6666666666666666,0.5,0.112635
+115,40,1,appointment-access,fixed,orthopedics,Orthopedics,new-york,New York,New York,completed,2,4,true,4,4,4,0,1,0,0.100075
+116,40,2,appointment-access,fixed,orthopedics,Orthopedics,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.0712
+117,41,1,appointment-access,fixed,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.12513
+118,41,2,appointment-access,fixed,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.11384
+119,42,1,appointment-access,fixed,orthopedics,Orthopedics,houston,Houston,Texas,completed,2,4,true,3,4,3,1,1,0.25,0.110495
+120,42,2,appointment-access,fixed,orthopedics,Orthopedics,houston,Houston,Texas,completed,1,4,true,5,4,4,0,0.8,0,0.071665
+121,43,1,appointment-access,fixed,ophthalmology,Ophthalmology,new-york,New York,New York,completed,1,4,true,4,4,4,0,1,0,0.072325
+122,43,2,appointment-access,fixed,ophthalmology,Ophthalmology,new-york,New York,New York,completed,1,4,true,3,4,1,3,0.3333333333333333,0.75,0.071775
+123,44,1,appointment-access,fixed,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07208
+124,44,2,appointment-access,fixed,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.082905
+125,45,1,appointment-access,fixed,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,2,4,true,4,4,3,1,0.75,0.25,0.11638
+126,45,2,appointment-access,fixed,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,2,4,true,3,4,2,2,0.6666666666666666,0.5,0.114605
+127,46,1,appointment-access,fixed,urgent-care,Urgent care,new-york,New York,New York,completed,2,4,true,4,4,4,0,1,0,0.11404
+128,46,2,appointment-access,fixed,urgent-care,Urgent care,new-york,New York,New York,completed,2,4,true,4,4,4,0,1,0,0.113
+129,47,1,appointment-access,fixed,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.10399
+130,47,2,appointment-access,fixed,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,4,0,1,0,0.113785
+131,48,1,appointment-access,fixed,urgent-care,Urgent care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.072895
+132,48,2,appointment-access,fixed,urgent-care,Urgent care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.08183
+133,49,1,appointment-access,fixed,primary-care,Primary care,new-york,New York,New York,completed,3,4,true,4,4,3,1,0.75,0.25,0.141285
+134,49,2,appointment-access,fixed,primary-care,Primary care,new-york,New York,New York,completed,3,4,true,4,4,3,1,0.75,0.25,0.1562
+135,50,1,appointment-access,fixed,primary-care,Primary care,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.11161
+136,50,2,appointment-access,fixed,primary-care,Primary care,chicago,Chicago,Illinois,completed,2,4,true,4,4,4,0,1,0,0.12381
+137,51,1,appointment-access,fixed,primary-care,Primary care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.072055
+138,51,2,appointment-access,fixed,primary-care,Primary care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.070875
+139,52,1,appointment-access,fixed,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,2,4,true,4,4,4,0,1,0,0.115715
+140,52,2,appointment-access,fixed,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.11525
+141,53,1,appointment-access,fixed,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.125065
+142,53,2,appointment-access,fixed,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,2,4,true,4,4,4,0,1,0,0.12349
+143,54,1,appointment-access,fixed,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.081085
+144,54,2,appointment-access,fixed,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.07274
+145,55,1,cost-insurance,fixed,fertility,Fertility,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.114945
+146,55,2,cost-insurance,fixed,fertility,Fertility,new-york,New York,New York,completed,3,4,true,4,4,2,2,0.5,0.5,0.18954
+147,56,1,cost-insurance,fixed,fertility,Fertility,chicago,Chicago,Illinois,completed,2,4,true,5,4,2,2,0.4,0.5,0.136245
+148,56,2,cost-insurance,fixed,fertility,Fertility,chicago,Chicago,Illinois,completed,1,4,true,5,4,4,0,0.8,0,0.07249
+149,57,1,cost-insurance,fixed,fertility,Fertility,houston,Houston,Texas,completed,2,4,true,2,4,2,2,1,0.5,0.13507
+150,57,2,cost-insurance,fixed,fertility,Fertility,houston,Houston,Texas,completed,2,4,true,2,4,2,2,1,0.5,0.135365
+151,58,1,cost-insurance,fixed,orthopedics,Orthopedics,new-york,New York,New York,completed,1,4,true,4,4,3,1,0.75,0.25,0.082145
+152,58,2,cost-insurance,fixed,orthopedics,Orthopedics,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.12484
+153,59,1,cost-insurance,fixed,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,1,4,true,4,4,1,3,0.25,0.75,0.081575
+154,59,2,cost-insurance,fixed,orthopedics,Orthopedics,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.126675
+155,60,1,cost-insurance,fixed,orthopedics,Orthopedics,houston,Houston,Texas,completed,3,4,true,3,4,2,2,0.6666666666666666,0.5,0.176785
+156,60,2,cost-insurance,fixed,orthopedics,Orthopedics,houston,Houston,Texas,completed,2,4,true,3,4,2,2,0.6666666666666666,0.5,0.125445
+157,61,1,cost-insurance,fixed,ophthalmology,Ophthalmology,new-york,New York,New York,completed,2,4,true,2,4,2,2,1,0.5,0.13501
+158,61,2,cost-insurance,fixed,ophthalmology,Ophthalmology,new-york,New York,New York,completed,3,4,true,3,4,2,2,0.6666666666666666,0.5,0.16775
+159,62,1,cost-insurance,fixed,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,2,4,true,4,4,4,0,1,0,0.125175
+160,62,2,cost-insurance,fixed,ophthalmology,Ophthalmology,chicago,Chicago,Illinois,completed,2,4,true,1,4,1,3,1,0.75,0.12439
+161,63,1,cost-insurance,fixed,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,1,4,true,4,4,3,1,0.75,0.25,0.08214
+162,63,2,cost-insurance,fixed,ophthalmology,Ophthalmology,houston,Houston,Texas,completed,1,4,true,4,4,3,1,0.75,0.25,0.08154
+163,64,1,cost-insurance,fixed,urgent-care,Urgent care,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.11387
+164,64,2,cost-insurance,fixed,urgent-care,Urgent care,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.11255
+165,65,1,cost-insurance,fixed,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,3,1,0.75,0.25,0.136235
+166,65,2,cost-insurance,fixed,urgent-care,Urgent care,chicago,Chicago,Illinois,completed,2,4,true,4,4,2,2,0.5,0.5,0.13453
+167,66,1,cost-insurance,fixed,urgent-care,Urgent care,houston,Houston,Texas,completed,2,4,true,4,4,3,1,0.75,0.25,0.12552
+168,66,2,cost-insurance,fixed,urgent-care,Urgent care,houston,Houston,Texas,completed,1,4,true,4,4,4,0,1,0,0.081745
+169,67,1,cost-insurance,fixed,primary-care,Primary care,new-york,New York,New York,completed,1,4,true,5,4,4,0,0.8,0,0.072545
+170,67,2,cost-insurance,fixed,primary-care,Primary care,new-york,New York,New York,completed,2,4,true,4,4,3,1,0.75,0.25,0.129245
+171,68,1,cost-insurance,fixed,primary-care,Primary care,chicago,Chicago,Illinois,completed,2,4,true,4,4,2,2,0.5,0.5,0.12364
+172,68,2,cost-insurance,fixed,primary-care,Primary care,chicago,Chicago,Illinois,completed,1,4,true,4,4,4,0,1,0,0.07044
+173,69,1,cost-insurance,fixed,primary-care,Primary care,houston,Houston,Texas,completed,2,4,true,4,4,2,2,0.5,0.5,0.12385
+174,69,2,cost-insurance,fixed,primary-care,Primary care,houston,Houston,Texas,completed,2,4,true,4,4,3,1,0.75,0.25,0.1357
+175,70,1,cost-insurance,fixed,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,2,4,true,3,4,1,3,0.3333333333333333,0.75,0.1239
+176,70,2,cost-insurance,fixed,bariatric-surgery,Bariatric surgery,new-york,New York,New York,completed,2,4,true,3,4,2,2,0.6666666666666666,0.5,0.1249
+177,71,1,cost-insurance,fixed,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,2,4,true,4,4,4,0,1,0,0.125465
+178,71,2,cost-insurance,fixed,bariatric-surgery,Bariatric surgery,chicago,Chicago,Illinois,completed,2,4,true,3,4,3,1,1,0.25,0.112585
+179,72,1,cost-insurance,fixed,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,2,4,true,3,4,2,2,0.6666666666666666,0.5,0.1279
+180,72,2,cost-insurance,fixed,bariatric-surgery,Bariatric surgery,houston,Houston,Texas,completed,2,4,false,0,4,0,4,,1,0.127495

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img">
+<rect width="1400" height="900" fill="#FFFFFF"/>
+<text x="70" y="92.7" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="start">The shortlist path changed with the patient task</text>
+<text x="70" y="134.9" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="start">Two related measures with different denominators</text>
+<rect x="70" y="175" width="595" height="585" rx="22" fill="#F7F6F2"/>
+<text x="102" y="227.8" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">Initial provider mentions retained</text>
+<text x="102" y="260.8" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">in the final answer</text>
+<text x="102" y="296.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">Denominator: provider mentions in the first action</text>
+<text x="102" y="379.6" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">Broad comparison</text>
+<rect x="310" y="369" width="315" height="32" rx="16" fill="#DFF1EB"/>
+<rect x="310" y="369" width="293.0232558139535" height="32" rx="16" fill="#00866A"/>
+<text x="625" y="434.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end">400 of 430</text>
+<text x="625" y="352.6" fill="#00866A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end">93.0%</text>
+<text x="102" y="514.6" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">Appointment access</text>
+<rect x="310" y="504" width="315" height="32" rx="16" fill="#DFF1EB"/>
+<rect x="310" y="504" width="273.9130434782609" height="32" rx="16" fill="#00866A"/>
+<text x="625" y="569.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end">120 of 138</text>
+<text x="625" y="487.6" fill="#00866A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end">87.0%</text>
+<text x="102" y="649.6" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">Cost and insurance</text>
+<rect x="310" y="639" width="315" height="32" rx="16" fill="#DFF1EB"/>
+<rect x="310" y="639" width="228.1889763779527" height="32" rx="16" fill="#00866A"/>
+<text x="625" y="704.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end">92 of 127</text>
+<text x="625" y="622.6" fill="#00866A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end">72.4%</text>
+<text x="310" y="726.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">0%</text>
+<text x="625" y="726.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end">100%</text>
+<rect x="735" y="175" width="595" height="585" rx="22" fill="#F7F6F2"/>
+<text x="767" y="227.8" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">Final providers absent</text>
+<text x="767" y="260.8" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">from the first action</text>
+<text x="767" y="296.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">Denominator: provider positions in the final answer</text>
+<text x="767" y="379.6" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">Broad comparison</text>
+<rect x="975" y="369" width="315" height="32" rx="16" fill="#F7E4DE"/>
+<rect x="975" y="369" width="23.33333333333337" height="32" rx="16" fill="#C9553D"/>
+<text x="1290" y="434.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end">32 of 432</text>
+<text x="1290" y="352.6" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end">7.4%</text>
+<text x="767" y="514.6" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">Appointment access</text>
+<rect x="975" y="504" width="315" height="32" rx="16" fill="#F7E4DE"/>
+<rect x="975" y="504" width="52.5" height="32" rx="16" fill="#C9553D"/>
+<text x="1290" y="569.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end">24 of 144</text>
+<text x="1290" y="487.6" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end">16.7%</text>
+<text x="767" y="649.6" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">Cost and insurance</text>
+<rect x="975" y="639" width="315" height="32" rx="16" fill="#F7E4DE"/>
+<rect x="975" y="639" width="113.75" height="32" rx="16" fill="#C9553D"/>
+<text x="1290" y="704.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end">52 of 144</text>
+<text x="1290" y="622.6" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="end">36.1%</text>
+<text x="975" y="726.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">0%</text>
+<text x="1290" y="726.7" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end">100%</text>
+<line x1="70" y1="810" x2="1330" y2="810" stroke="#D8DEDA" stroke-width="2"/>
+<text x="70" y="851.4" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Do not subtract one panel from the other: the denominators differ.</text>
+</svg>

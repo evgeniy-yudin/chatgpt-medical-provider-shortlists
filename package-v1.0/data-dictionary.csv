@@ -1,0 +1,58 @@
+file,field,data_type,definition
+chatgpt-medical-provider-shortlists-v1.0,scope_type,string,Overall or named scenario scope represented by the summary row.
+chatgpt-medical-provider-shortlists-v1.0,responses,integer,Completed API responses in the scope.
+chatgpt-medical-provider-shortlists-v1.0,prompt_cells,integer,Distinct frozen prompt cells in the scope.
+chatgpt-medical-provider-shortlists-v1.0,responses_with_provider_in_first_action,integer,Responses whose first returned web-search action included at least one provider organization in its query strings.
+chatgpt-medical-provider-shortlists-v1.0,responses_with_provider_in_first_action_rate,number,Response-level numerator divided by completed responses.
+chatgpt-medical-provider-shortlists-v1.0,first_action_provider_mentions,integer,Pooled provider-entity occurrences identified across first-action query sets after within-response deduplication.
+chatgpt-medical-provider-shortlists-v1.0,retained_first_action_provider_mentions,integer,First-action provider occurrences also present in the final four-provider answer for the same response.
+chatgpt-medical-provider-shortlists-v1.0,first_action_to_final_retention_rate,number,Retained first-action provider occurrences divided by all first-action provider occurrences; this denominator differs from final_absent_from_first_action_rate.
+chatgpt-medical-provider-shortlists-v1.0,final_provider_positions,integer,Provider positions in the final answers; four per completed response.
+chatgpt-medical-provider-shortlists-v1.0,final_positions_already_named_in_first_action,integer,Final provider positions occupied by organizations present in the first returned search-action query set.
+chatgpt-medical-provider-shortlists-v1.0,final_positions_already_named_rate,number,Final positions already named in the first action divided by all final provider positions.
+chatgpt-medical-provider-shortlists-v1.0,final_providers_absent_from_first_action,integer,Final provider positions occupied by organizations absent from the first returned search-action query set.
+chatgpt-medical-provider-shortlists-v1.0,final_absent_from_first_action_rate,number,Final providers absent from the first action divided by all final provider positions.
+chatgpt-medical-provider-shortlists-v1.0,mean_pairwise_first_action_jaccard,number,Unweighted mean across prompt cells of pairwise Jaccard similarity between provider sets in repeated first actions.
+chatgpt-medical-provider-shortlists-v1.0,mean_pairwise_final_jaccard,number,Unweighted mean across prompt cells of pairwise Jaccard similarity between repeated final provider sets.
+chatgpt-medical-provider-shortlists-v1.0,mean_search_actions,number,Mean returned web-search actions per response.
+scenario-metrics,retention_ci_95_lower,number,Lower bound of the 95% exact-prompt-cell-clustered percentile bootstrap interval for retention.
+scenario-metrics,retention_ci_95_upper,number,Upper bound of the same interval.
+scenario-metrics,final_absent_ci_95_lower,number,Lower bound of the 95% exact-prompt-cell-clustered percentile bootstrap interval for the final-absent rate.
+scenario-metrics,final_absent_ci_95_upper,number,Upper bound of the same interval.
+scenario-metrics,retention_bootstrap_seed,integer,Fixed pseudorandom seed used for the scenario retention interval.
+scenario-metrics,final_absent_bootstrap_seed,integer,Fixed pseudorandom seed used for the scenario final-absent interval.
+scenario-metrics,bootstrap_repetitions,integer,"Bootstrap replicates used for each reported scenario interval; 10,000 in version 1.0."
+scenario-metrics,bootstrap_cluster_unit,string,Resampling unit for the scenario intervals: exact prompt cell.
+segment-metrics,scope_type,string,"Aggregation dimension: overall, scenario, service_line, metro, scenario_service_line, scenario_metro, or general_prompt_phrasing."
+segment-metrics,scope_key,string,Machine-readable public scope key; not an internal collection identifier.
+segment-metrics,scope_label,string,Reader-facing scope label.
+segment-metrics,estimated_cost_usd,number,Estimated analytical API cost allocated to the scope from returned usage and search-action counts.
+response-metrics,response_number,integer,Sequential public row number; not the provider API response identifier or internal collection task identifier.
+response-metrics,prompt_cell_number,integer,Sequential public prompt-cell number shared with prompt-manifest.csv and cell-stability.csv.
+response-metrics,repeat_index,integer,Fresh independent response number within the exact prompt cell.
+response-metrics,scenario,string,Commercial prompt scenario.
+response-metrics,prompt_variant,string,Frozen general-comparison phrasing A/B or fixed scenario wording.
+response-metrics,provider_named_in_first_action,boolean,Whether at least one provider organization appeared in the query strings of the first returned web-search action.
+response-metrics,first_action_provider_count,integer,Provider entities identified in first-action query strings after within-response deduplication.
+response-metrics,retained_first_action_provider_count,integer,First-action provider entities also present in the final answer.
+response-metrics,final_providers_absent_from_first_action,integer,Final provider entities absent from the first returned search-action query set.
+response-metrics,first_action_retention_rate,number,Retained first-action providers divided by first-action provider count for the response; blank when the denominator is zero.
+response-metrics,final_absent_from_first_action_rate,number,Final providers absent from the first action divided by final provider count for the response.
+cell-stability,prompt_cell_number,integer,Sequential public prompt-cell number.
+cell-stability,repeats,integer,Fresh independent responses in the exact prompt cell.
+cell-stability,mean_pairwise_first_action_jaccard,number,Mean pairwise set intersection divided by union across repeated first-action provider sets.
+cell-stability,mean_pairwise_final_jaccard,number,Mean pairwise set intersection divided by union across repeated final provider sets.
+stability-pairs,prompt_cell_number,integer,Sequential public prompt-cell number shared with prompt-manifest.csv and cell-stability.csv.
+stability-pairs,pair_number,integer,Sequential pair number within the prompt cell after ordering responses by repeat index.
+stability-pairs,left_response_number,integer,Sequential public response number for the lower-repeat member of the pair.
+stability-pairs,right_response_number,integer,Sequential public response number for the higher-repeat member of the pair.
+stability-pairs,first_action_intersection_count,integer,Provider-entity count in the intersection of the two first-action sets; provider names are not published.
+stability-pairs,first_action_union_count,integer,Provider-entity count in the union of the two first-action sets; provider names are not published.
+stability-pairs,first_action_jaccard,number,First-action intersection count divided by union count; blank only if both sets are empty.
+stability-pairs,final_intersection_count,integer,Provider-entity count in the intersection of the two final-answer sets; provider names are not published.
+stability-pairs,final_union_count,integer,Provider-entity count in the union of the two final-answer sets; provider names are not published.
+stability-pairs,final_jaccard,number,Final-answer intersection count divided by union count; blank only if both sets are empty.
+prompt-manifest,prompt_cell_number,integer,Sequential public prompt-cell number; intentionally different from internal collection identifiers.
+prompt-manifest,planned_repeats,integer,Fresh independent responses specified for the exact prompt cell.
+prompt-manifest,prompt_text,string,Exact frozen brand-free commercial provider-selection prompt.
+prompt-manifest,brand_named_in_prompt,boolean,Always false in the analytical prompt panel.

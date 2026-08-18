@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img">
+<rect width="1400" height="900" fill="#FFFFFF"/>
+<text x="70" y="89.0" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="start">Cost answers differed from the first action in every service line</text>
+<text x="70" y="132.9" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="start">Share of final provider positions absent from the first search-action queries</text>
+<line x1="420.0" y1="205" x2="420.0" y2="725" stroke="#D8DEDA" stroke-width="1"/>
+<text x="420.0" y="184.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">0%</text>
+<line x1="563.3333333333334" y1="205" x2="563.3333333333334" y2="725" stroke="#D8DEDA" stroke-width="1"/>
+<text x="563.3333333333334" y="184.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">10%</text>
+<line x1="706.6666666666667" y1="205" x2="706.6666666666667" y2="725" stroke="#D8DEDA" stroke-width="1"/>
+<text x="706.6666666666667" y="184.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">20%</text>
+<line x1="850.0" y1="205" x2="850.0" y2="725" stroke="#D8DEDA" stroke-width="1"/>
+<text x="850.0" y="184.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">30%</text>
+<line x1="993.3333333333334" y1="205" x2="993.3333333333334" y2="725" stroke="#D8DEDA" stroke-width="1"/>
+<text x="993.3333333333334" y="184.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">40%</text>
+<line x1="1136.6666666666667" y1="205" x2="1136.6666666666667" y2="725" stroke="#D8DEDA" stroke-width="1"/>
+<text x="1136.6666666666667" y="184.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">50%</text>
+<line x1="1280.0" y1="205" x2="1280.0" y2="725" stroke="#D8DEDA" stroke-width="1"/>
+<text x="1280.0" y="184.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">60%</text>
+<text x="70" y="250.0" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Bariatric surgery</text>
+<rect x="420" y="230" width="860" height="35" rx="17" fill="#F7E4DE"/>
+<rect x="420" y="230" width="716.6666666666667" height="35" rx="17" fill="#C9553D"/>
+<text x="1154.6666666666667" y="245.9" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">50.0%</text>
+<text x="1154.6666666666667" y="271.8" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">12 of 24</text>
+<text x="70" y="330.0" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Orthopedics</text>
+<rect x="420" y="310" width="860" height="35" rx="17" fill="#F7E4DE"/>
+<rect x="420" y="310" width="597.2222222222223" height="35" rx="17" fill="#C9553D"/>
+<text x="1035.2222222222222" y="325.9" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">41.7%</text>
+<text x="1035.2222222222222" y="351.8" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">10 of 24</text>
+<text x="70" y="410.0" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Fertility</text>
+<rect x="420" y="390" width="860" height="35" rx="17" fill="#F7E4DE"/>
+<rect x="420" y="390" width="537.5" height="35" rx="17" fill="#C9553D"/>
+<text x="975.5" y="405.9" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">37.5%</text>
+<text x="975.5" y="431.8" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">9 of 24</text>
+<text x="70" y="490.0" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Ophthalmology</text>
+<rect x="420" y="470" width="860" height="35" rx="17" fill="#F7E4DE"/>
+<rect x="420" y="470" width="537.5" height="35" rx="17" fill="#C9553D"/>
+<text x="975.5" y="485.9" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">37.5%</text>
+<text x="975.5" y="511.8" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">9 of 24</text>
+<text x="70" y="570.0" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Primary care</text>
+<rect x="420" y="550" width="860" height="35" rx="17" fill="#F7E4DE"/>
+<rect x="420" y="550" width="358.33333333333337" height="35" rx="17" fill="#C9553D"/>
+<text x="796.3333333333334" y="565.9" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">25.0%</text>
+<text x="796.3333333333334" y="591.8" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">6 of 24</text>
+<text x="70" y="650.0" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Urgent care</text>
+<rect x="420" y="630" width="860" height="35" rx="17" fill="#F7E4DE"/>
+<rect x="420" y="630" width="358.33333333333337" height="35" rx="17" fill="#C9553D"/>
+<text x="796.3333333333334" y="645.9" fill="#C9553D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">25.0%</text>
+<text x="796.3333333333334" y="671.8" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">6 of 24</text>
+<line x1="70" y1="777" x2="1330" y2="777" stroke="#D8DEDA" stroke-width="2"/>
+<text x="70" y="821.4" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Six responses across three prompt cells per service line; exploratory, not a service-line ranking.</text>
+</svg>

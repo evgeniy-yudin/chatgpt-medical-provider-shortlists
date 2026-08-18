@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+title: "ChatGPT Named Most Final-Shortlist Medical Providers in Its First Search Queries"
+version: "1.0"
+date-released: 2026-08-18
+authors:
+  - family-names: "Yudin"
+    given-names: "Evgeniy"
+url: "https://rotgar.com/medical/resources/chatgpt-medical-provider-shortlists"
+license: "CC-BY-4.0"
+abstract: "A descriptive US benchmark of medical-provider names in the first returned web-search action and the final four-provider answer from one chat-latest Responses API configuration. Boris Teplyakov reviewed the methodology as SEO Lead; this was not a clinical subject-matter review or an assessment of providers named in the responses."
+keywords:
+  - "ChatGPT"
+  - "healthcare marketing"
+  - "medical providers"
+  - "brand visibility"
+  - "web search"
+  - "United States"

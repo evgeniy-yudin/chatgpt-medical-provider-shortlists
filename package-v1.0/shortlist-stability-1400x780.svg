@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780" role="img">
+<rect width="1400" height="780" fill="#FFFFFF"/>
+<text x="70" y="90.7" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="start">Final provider lists were least stable for cost questions</text>
+<text x="70" y="132.9" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="start">Mean pairwise Jaccard similarity within exact repeated-prompt cells</text>
+<line x1="500.0" y1="215" x2="500.0" y2="505" stroke="#D8DEDA" stroke-width="1"/>
+<text x="500.0" y="198.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">0%</text>
+<line x1="658.0" y1="215" x2="658.0" y2="505" stroke="#D8DEDA" stroke-width="1"/>
+<text x="658.0" y="198.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">20%</text>
+<line x1="816.0" y1="215" x2="816.0" y2="505" stroke="#D8DEDA" stroke-width="1"/>
+<text x="816.0" y="198.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">40%</text>
+<line x1="974.0" y1="215" x2="974.0" y2="505" stroke="#D8DEDA" stroke-width="1"/>
+<text x="974.0" y="198.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">60%</text>
+<line x1="1132.0" y1="215" x2="1132.0" y2="505" stroke="#D8DEDA" stroke-width="1"/>
+<text x="1132.0" y="198.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">80%</text>
+<line x1="1290.0" y1="215" x2="1290.0" y2="505" stroke="#D8DEDA" stroke-width="1"/>
+<text x="1290.0" y="198.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">100%</text>
+<text x="70" y="310.8" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">Broad comparison</text>
+<text x="70" y="344.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start">36 cells · 3 repeats per cell</text>
+<line x1="1115.4197530864199" y1="315" x2="1119.2164902998238" y2="315" stroke="#82908B" stroke-width="5"/>
+<circle cx="1119.2164902998238" cy="315" r="13" fill="#FFFFFF" stroke="#82908B" stroke-width="4"/>
+<circle cx="1115.4197530864199" cy="315" r="13" fill="#075F47"/>
+<text x="1119.2164902998238" y="283.2" fill="#82908B" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">78.4%</text>
+<text x="1115.4197530864199" y="361.2" fill="#075F47" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">77.9%</text>
+<text x="70" y="450.8" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">Appointment access</text>
+<text x="70" y="484.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start">18 cells · 2 repeats per cell</text>
+<line x1="983.1957671957672" y1="455" x2="1030.324074074074" y2="455" stroke="#82908B" stroke-width="5"/>
+<circle cx="1030.324074074074" cy="455" r="13" fill="#FFFFFF" stroke="#82908B" stroke-width="4"/>
+<circle cx="983.1957671957672" cy="455" r="13" fill="#075F47"/>
+<text x="1030.324074074074" y="423.2" fill="#82908B" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">67.1%</text>
+<text x="983.1957671957672" y="501.2" fill="#075F47" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">61.2%</text>
+<text x="70" y="590.8" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">Cost and insurance</text>
+<text x="70" y="624.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start">18 cells · 2 repeats per cell</text>
+<line x1="897.9259259259259" y1="595" x2="1018.6203703703703" y2="595" stroke="#82908B" stroke-width="5"/>
+<circle cx="1018.6203703703703" cy="595" r="13" fill="#FFFFFF" stroke="#82908B" stroke-width="4"/>
+<circle cx="897.9259259259259" cy="595" r="13" fill="#075F47"/>
+<text x="1018.6203703703703" y="563.2" fill="#82908B" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">65.6%</text>
+<text x="897.9259259259259" y="641.2" fill="#075F47" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">50.4%</text>
+<circle cx="77" cy="698" r="10" fill="#FFFFFF" stroke="#82908B" stroke-width="3"/>
+<text x="98" y="700.5" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start">First search action</text>
+<circle cx="330" cy="698" r="10" fill="#075F47"/>
+<text x="351" y="700.5" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start">Final answer</text>
+<text x="1290" y="699.6" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="end">100% = identical provider sets · 0% = no shared providers</text>
+</svg>

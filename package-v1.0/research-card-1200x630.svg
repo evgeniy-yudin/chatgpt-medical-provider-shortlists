@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<rect width="1200" height="630" fill="#F7F6F2"/>
+<rect x="0" y="0" width="22" height="630" rx="0" fill="#00866A"/>
+<text x="74" y="79.1" fill="#075F47" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start">MEDICAL AI SEARCH STUDY · UNITED STATES</text>
+<text x="74" y="153.0" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="start">Most final provider names were already</text>
+<text x="74" y="203.0" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="start">present in ChatGPT’s first search action</text>
+<text x="74" y="352.1" fill="#075F47" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="700" text-anchor="start">85.0%</text>
+<text x="450" y="305.4" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">612 of 720 final provider positions</text>
+<text x="450" y="343.9" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="start">were named in the first returned search-action queries</text>
+<rect x="74" y="425" width="1052" height="97" rx="18" fill="#FFFFFF" stroke="#D8DEDA" stroke-width="2"/>
+<text x="104" y="474.4" fill="#111412" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">179 of 180 responses</text>
+<text x="438" y="473.9" fill="#34413D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="start">contained at least one provider in the first search action</text>
+<text x="74" y="584.2" fill="#64706C" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start">180 responses · 72 frozen prompt cells · 6 service lines · 3 metros</text>
+</svg>

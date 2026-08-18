@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "dataset_id": "chatgpt-medical-provider-shortlists-v1.0",
+  "version": "1.0",
+  "publication_date": "2026-08-18",
+  "fieldwork": {
+    "start": "2026-08-18T13:35:58Z",
+    "end": "2026-08-18T14:10:01Z"
+  },
+  "canonical_url": "https://rotgar.com/medical/resources/chatgpt-medical-provider-shortlists",
+  "license": {
+    "identifier": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "files": [
+    {
+      "path": "cell-stability.csv",
+      "media_type": "text/csv; charset=utf-8",
+      "bytes": 7787,
+      "sha256": "cdf9c6ebba66a88601ce348bc1839225803a38dcafdc3927014c2ac7891ede59",
+      "data_rows": 72
+    },
+    {
+      "path": "chatgpt-medical-provider-shortlists-v1.0.csv",
+      "media_type": "text/csv; charset=utf-8",
+      "bytes": 1678,
+      "sha256": "b6299b98ac3ad30c4b93be6f91a3e4de2c1c9fd931719b70b7bc7ffa86b5440e",
+      "data_rows": 4
+    },
+    {
+      "path": "chatgpt-medical-provider-shortlists-v1.0.json",
+      "media_type": "application/json; charset=utf-8",
+      "bytes": 339287,
+      "sha256": "7c4371a2cc50fbb3b48236ff13beeea845a0f4ff19f8155ba5ddc1b6e5372abd"
+    },
+    {
+      "path": "chatgpt-medical-provider-shortlists-v1.0.xlsx",
+      "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 63464,
+      "sha256": "6c7537354f934a91245c587c23529cd386c90ffa5bb3cf020b3e71adde528f39"
+    },
+    {
+      "path": "citation.bib",
+      "media_type": "text/plain; charset=utf-8",
+      "bytes": 600,
+      "sha256": "f91836b50e9cc4a43a2047be0c46b8f5f8e20b8a4e33a4d181ffddcf0714f3de"
+    },
+    {
+      "path": "CITATION.cff",
+      "media_type": "text/plain; charset=utf-8",
+      "bytes": 883,
+      "sha256": "ea954f87eb69f55ad8c7aedc046133b681490aefad67eeaee588577bdd51f45f"
+    },
+    {
+      "path": "cost-service-lines-1400x900.png",
+      "media_type": "image/png",
+      "bytes": 69173,
+      "sha256": "bb18327e20dd4422dc2f6546666eaf780a1c5d5720309af904785d462d283837"
+    },
+    {
+      "path": "cost-service-lines-1400x900.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 6419,
+      "sha256": "63cbdfa6a94eaa0bb1ca42e1311eaeb8f76e57683ffe375e9fe492cbe62ee4ff"
+    },
+    {
+      "path": "data-dictionary.csv",
+      "media_type": "text/csv; charset=utf-8",
+      "bytes": 7882,
+      "sha256": "f5733f2d60e2d23b5d243875e562f15be4f6736620295a26b9b8a8c7798c3864",
+      "data_rows": 57
+    },
+    {
+      "path": "dataset-metadata.json",
+      "media_type": "application/json; charset=utf-8",
+      "bytes": 4333,
+      "sha256": "195a843c6dec9ef89d4f265122239f368a8c65a013e25bc7654d89e19b3b9cb7"
+    },
+    {
+      "path": "LICENSE.txt",
+      "media_type": "text/plain; charset=utf-8",
+      "bytes": 896,
+      "sha256": "82571a73474e358c997dc801baaf1eff4e22241d6dff5c2eda15a6f8fc81b19e"
+    },
+    {
+      "path": "METHODOLOGY.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "bytes": 3536,
+      "sha256": "1d59eebc00b7446656689292aa8f5307cfbaa9e41746fc0739486cbfd7fd33e6"
+    },
+    {
+      "path": "prompt-manifest.csv",
+      "media_type": "text/csv; charset=utf-8",
+      "bytes": 47441,
+      "sha256": "cff507c483119a4d39e128080d23c8f71aef21a43d35ba438626e3a5526a6244",
+      "data_rows": 72
+    },
+    {
+      "path": "README.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "bytes": 2684,
+      "sha256": "53231bb0cb430f8ad0258b02afce0c25853b05e988533076e0d80f691371f894"
+    },
+    {
+      "path": "research-card-1200x630.png",
+      "media_type": "image/png",
+      "bytes": 62530,
+      "sha256": "689488f5652a2bc0eabef7ea814ea0ce038006a98a4bc3cde991fc8437b2082d"
+    },
+    {
+      "path": "research-card-1200x630.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1972,
+      "sha256": "9ddc404ae458be9f85e9bb12dcb27133de8d82166c3e8c303ad5f76241585f31"
+    },
+    {
+      "path": "response-metrics.csv",
+      "media_type": "text/csv; charset=utf-8",
+      "bytes": 22648,
+      "sha256": "1274b11a68b50b4676d81bd5fbc8ac74ff110f2367fa268b9d4a9d188be9b3b8",
+      "data_rows": 180
+    },
+    {
+      "path": "scenario-metrics.csv",
+      "media_type": "text/csv; charset=utf-8",
+      "bytes": 1715,
+      "sha256": "b53001cee274d518c20335661a9408671fd55b5cbd5afb63d5e3f5d4965f577c",
+      "data_rows": 3
+    },
+    {
+      "path": "scenario-paths-1400x900.png",
+      "media_type": "image/png",
+      "bytes": 67055,
+      "sha256": "6633f54abc582b5d45c8e59417dfd1ebd172092156b6d3a3be7dd3b5a0a421a7"
+    },
+    {
+      "path": "scenario-paths-1400x900.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 6258,
+      "sha256": "dc78af91dfd46b0c881c2072f873bffab039b94aebd6abda31515512f5a57edb"
+    },
+    {
+      "path": "segment-metrics.csv",
+      "media_type": "text/csv; charset=utf-8",
+      "bytes": 8368,
+      "sha256": "c2bad31d74d8ad041aeba68b686c9d27295375cccf313c419ad9bdd6366545f9",
+      "data_rows": 42
+    },
+    {
+      "path": "shortlist-stability-1400x780.png",
+      "media_type": "image/png",
+      "bytes": 62453,
+      "sha256": "c8da40453b7846c45ec8e7a1a76996880d6de73bcc2eb88447ff46d0b047a0da"
+    },
+    {
+      "path": "shortlist-stability-1400x780.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 5390,
+      "sha256": "a419aacbf04bf54cd3dd2fcb94832f0c0f4d7f1accdf99e59d5732474f72ecd0"
+    },
+    {
+      "path": "stability-pairs.csv",
+      "media_type": "text/csv; charset=utf-8",
+      "bytes": 4400,
+      "sha256": "4f7ceb813b153a24a44377515658f9f278bc79df0298b18bafa93898b78f3a8f",
+      "data_rows": 144
+    }
+  ]
+}

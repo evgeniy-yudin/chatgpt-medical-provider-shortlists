@@ -1,0 +1,11 @@
+ChatGPT Named Most Final-Shortlist Medical Providers in Its First Search Queries
+
+Copyright © 2026 Evgeniy Yudin / Rotgar Research.
+
+The Rotgar-owned derived data and documentation in this package are licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Recommended attribution:
+Evgeniy Yudin, “ChatGPT Named Most Final-Shortlist Medical Providers in Its First Search Queries,” version 1.0, Rotgar Research, 2026-08-18, https://rotgar.com/medical/resources/chatgpt-medical-provider-shortlists.
+
+The license applies to Rotgar-owned prompts, anonymous derived metrics, aggregates, charts, and documentation in this package. Names, trademarks, platform labels, and other third-party material remain the property of their respective owners. The package does not redistribute raw API payloads or full model answers.
