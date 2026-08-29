@@ -10,6 +10,7 @@ Version 1.0 data and documentation for a descriptive US-English benchmark of med
 - Zenodo record: https://zenodo.org/records/22003037
 - Publication date: 2026-08-18
 - Author: Evgeniy Yudin, Rotgar Research
+- ORCID: https://orcid.org/0009-0007-8400-9561
 - License: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
 
 ## Headline result
